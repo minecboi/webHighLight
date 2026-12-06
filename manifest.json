@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "KeyLight",
+  "version": "2.0.0",
+  "description": "Highlights the few key words on a page using a small on-device neural network. Runs fully offline.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "KeyLight: highlight key words"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["model.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

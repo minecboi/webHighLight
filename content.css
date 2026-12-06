@@ -1,0 +1,9 @@
+mark.sl-mark {
+  background: rgba(255, 208, 0, 0.55) !important;
+  color: inherit !important;
+  padding: 0 2px;
+  margin: 0 -1px;
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}

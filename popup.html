@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { width: 240px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif; }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 6px; background: #f5c400; font-weight: 600; cursor: pointer; }
+    button:hover { background: #e0b300; }
+    label { display: block; margin: 12px 0 4px; font-size: 12px; color: #555; }
+    input[type=range] { width: 100%; }
+    .ticks { display: flex; justify-content: space-between; font-size: 11px; color: #777; }
+    #status { margin-top: 10px; font-size: 12px; color: #555; min-height: 16px; }
+  </style>
+</head>
+<body>
+  <h1>KeyLight</h1>
+  <button id="toggle">Highlight key words</button>
+  <label for="level">Density</label>
+  <input id="level" type="range" min="1" max="3" step="1" value="2" />
+  <div class="ticks"><span>Light</span><span>Medium</span><span>Heavy</span></div>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
