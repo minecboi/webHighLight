@@ -2,6 +2,16 @@
 
 **KeyLight** is a Manifest V3 Chrome extension that highlights the key words on any web page using a small, on-device neural network. Everything runs locally in your browser—no external APIs, servers, or data collection.
 
+## Screenshots
+
+![KeyLight highlighting key words on the Wikipedia "Chess" article](screenshots/demo-chess.png)
+
+*KeyLight highlighting key words on the Wikipedia "Chess" article (Medium density).*
+
+<img src="screenshots/popup.png" alt="KeyLight popup with highlight toggle and density slider" width="280">
+
+*The popup: toggle highlights on/off and choose Light, Medium, or Heavy density.*
+
 ## Features
 
 - **100% Offline & Private:** Runs inference directly in the browser using the bundled `model.json` (int8-quantized embeddings + MLP layers).
