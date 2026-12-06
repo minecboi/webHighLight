@@ -8,6 +8,13 @@
 - **Adjustable Highlight Density:** Choose between **Light**, **Medium**, and **Heavy** highlight density from the extension popup; your preference is saved with `chrome.storage.local`.
 - **One-Click Toggle:** Easily highlight key words on the active tab or remove all highlights.
 - **Smart Content Filtering:** Skips navigation bars, footers, sidebars, forms, code blocks, scripts, and UI controls so only readable page content is highlighted.
+- **Keyboard Shortcut:** Press `Alt+H` on any page to toggle highlights without opening the popup.
+
+## Who It's For
+
+- **Students & researchers** — skim long articles, readings, and papers faster.
+- **Readers who struggle with dense text** — highlighted key words act as visual anchors that make long paragraphs easier to follow.
+- **Privacy-minded users** — no AI API, no account, no data collection. The model runs entirely on your device.
 
 ## Project Structure
 
@@ -31,3 +38,20 @@
 ## Privacy
 
 KeyLight processes page text entirely on your device. It uses the `storage` permission solely to remember your chosen highlight density setting. No browsing history or page content ever leaves your browser.
+
+## Roadmap
+
+- [ ] Add extension icons (16, 48, 128 px)
+- [ ] Switch from `<all_urls>` to `activeTab` and inject the script only when the user clicks
+- [ ] Stop exposing `model.json` to every website (prevents sites from detecting the extension)
+- [ ] Better highlight contrast on dark-mode websites
+- [ ] Smarter sentence splitting (handle abbreviations like "e.g.", "Dr.", "U.S.")
+- [ ] Custom highlight colours
+- [ ] Customisable keyboard shortcut
+- [ ] Publish on the Chrome Web Store
+
+## Contributing
+
+Bug reports, feature ideas, and pull requests are welcome! Please open an [issue](https://github.com/minecboi/webHighlight/issues) to share feedback or report pages where the highlights look wrong. That feedback directly helps improve the model.
+
+If you find KeyLight useful, consider giving the repo a ⭐. It helps other people discover it.
